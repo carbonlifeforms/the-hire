@@ -1,7 +1,7 @@
 title = "The Hire"
 author = "SiteMill"
 source = "https://github.com/carbonlifeforms/the-hire"
-release = "v1.0.1"
+release = "v1.1.0"
 order = 32
 tags = ["room"]
 screenshots = ["screenshots/home.jpg"]
