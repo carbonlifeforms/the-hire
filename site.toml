@@ -1,0 +1,14 @@
+name = "The Long Room"
+theme = "custom"
+
+[[plugin]]
+id = "pages"
+version = 2
+
+[[plugin]]
+id = "front"
+version = 1
+
+[[plugin]]
+id = "events"
+version = 1

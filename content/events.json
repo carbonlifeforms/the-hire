@@ -1,0 +1,39 @@
+{
+  "collections": {
+    "events": [
+      {
+        "id": "market",
+        "values": {
+          "title": "The market",
+          "slug": "the-market",
+          "starts": "2026-12-06T10:00:00Z",
+          "place": "The room",
+          "summary": "Tables out. Open to anyone selling from them.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "rehearsal",
+        "values": {
+          "title": "Rehearsal",
+          "slug": "rehearsal",
+          "starts": "2026-12-11T19:00:00Z",
+          "place": "The room",
+          "summary": "The choir. The piano is uncovered.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "supper",
+        "values": {
+          "title": "A supper",
+          "slug": "a-supper",
+          "starts": "2026-12-19T18:30:00Z",
+          "place": "The room",
+          "summary": "Long tables. The kitchen is in use.",
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

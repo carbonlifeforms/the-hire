@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{ $home := .Site.Plugins.front.home }}
+  {{ $name := .Site.Name }}
+  {{ with $home.name }}{{ $name = . }}{{ end }}
+  <title>{{ if eq .Title .Site.Name }}{{ $name }}{{ else }}{{ .Title }} · {{ $name }}{{ end }}</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">{{ $name }}</a>
+    <nav aria-label="Pages">
+      <a href="/">The room</a>
+      <a href="/events/">This month</a>
+      {{ range .Site.Plugins.pages.pages }}
+      <a href="{{ .url }}">{{ .title }}</a>
+      {{ end }}
+    </nav>
+  </header>
+  <main>
+    {{ .Content }}
+  </main>
+  {{ with $home.note }}
+  <footer class="foot">{{ field "note" $home }}</footer>
+  {{ end }}
+</body>
+</html>

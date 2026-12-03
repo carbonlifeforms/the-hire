@@ -1,0 +1,32 @@
+# Bundled. Installed into every new site.
+id = "pages"
+name = "Pages"
+version = 2
+runtime = "none"
+
+[[collection]]
+id = "pages"
+name = "Pages"
+path = "/{slug}"
+page_template = "page.html"
+title = "title"
+slug = "slug"
+status = "status"
+
+[[collection.field]]
+id = "title"
+type = "text"
+required = true
+
+[[collection.field]]
+id = "slug"
+type = "slug"
+from = "title"
+
+[[collection.field]]
+id = "body"
+type = "blocks"
+
+[[collection.field]]
+id = "status"
+type = "status"

@@ -1,0 +1,6 @@
+<article class="piece">
+  <p class="section">{{ .Item.starts | date "Monday 2 January 2006, 15:04" }}</p>
+  <h1>{{ .Item.title }}</h1>
+  {{ with .Item.place }}<p class="place">{{ . }}</p>{{ end }}
+  {{ with .Item.summary }}<div class="prose"><p>{{ . }}</p></div>{{ end }}
+</article>

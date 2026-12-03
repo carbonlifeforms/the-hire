@@ -1,0 +1,47 @@
+# A date, a place, a title, a line.
+id = "events"
+name = "Events"
+version = 1
+runtime = "none"
+
+[[collection]]
+id = "events"
+name = "Events"
+path = "/events/{slug}"
+list_path = "/events/"
+list_template = "list.html"
+page_template = "page.html"
+title = "title"
+slug = "slug"
+status = "status"
+sort = "starts"
+
+[[collection.field]]
+id = "title"
+type = "text"
+required = true
+
+[[collection.field]]
+id = "slug"
+type = "slug"
+from = "title"
+
+[[collection.field]]
+id = "starts"
+type = "datetime"
+help = "When it starts. The clock time is what the page prints."
+
+[[collection.field]]
+id = "place"
+type = "text"
+help = "Where it is."
+
+[[collection.field]]
+id = "summary"
+type = "text"
+widget = "textarea"
+help = "One or two lines."
+
+[[collection.field]]
+id = "status"
+type = "status"

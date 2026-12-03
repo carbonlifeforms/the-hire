@@ -1,0 +1,16 @@
+{{ $home := .Site.Plugins.front.home }}
+{{ $events := .Site.Plugins.events.events }}
+<section class="hall">
+  {{ with $home.hero }}<figure><img src="{{ .url }}" alt="{{ .alt }}"></figure>{{ end }}
+  <div>
+    <h1>{{ $home.name }}</h1>
+    <p class="line">{{ $home.line }}</p>
+    <p class="holds">{{ $home.holds }}</p>
+    <h2>This month</h2>
+    <ol>
+      {{ range $events }}
+      <li><time>{{ .starts | date "Monday 2 January" }}</time><a href="{{ .url }}">{{ .title }}</a></li>
+      {{ end }}
+    </ol>
+  </div>
+</section>

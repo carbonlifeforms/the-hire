@@ -1,0 +1,13 @@
+<section class="index events">
+  <h1>Dates</h1>
+  <ol>
+    {{ range .Items }}
+    <li>
+      <time>{{ .starts | date "Monday 2 January, 15:04" }}</time>
+      <a href="{{ .url }}">{{ .title }}</a>
+      {{ with .place }}<span class="place">{{ . }}</span>{{ end }}
+      {{ with .summary }}<p>{{ . }}</p>{{ end }}
+    </li>
+    {{ end }}
+  </ol>
+</section>

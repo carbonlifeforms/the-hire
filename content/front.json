@@ -1,0 +1,16 @@
+{
+  "singletons": {
+    "home": {
+      "id": "singleton",
+      "values": {
+        "name": "The Long Room",
+        "line": "A hall you can ask for.",
+        "holds": "Eighty chairs. A piano that is in tune in the winter. A kitchen through the far door, with a kettle and a large pot.",
+        "hero": {
+          "path": "media/84/84ffa419c3a59f17d11f6479bbd7d5f93930f3b4dbd1f2cf6929ec08681fdb3e.jpg",
+          "alt": "A hall with the chairs stacked."
+        }
+      }
+    }
+  }
+}
